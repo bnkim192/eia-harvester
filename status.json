@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-27",
+ "built_at": "2026-11-28",
  "base_ym": "2026-11",
  "sources": {
   "steo_gas": {
@@ -78,9 +78,9 @@
  },
  "panel": {
   "added": 0,
-  "revised": 37,
-  "unchanged": 4194,
-  "rows": 7485,
+  "revised": 21,
+  "unchanged": 4210,
+  "rows": 7506,
   "keys": 4243
  },
  "vintages": {
