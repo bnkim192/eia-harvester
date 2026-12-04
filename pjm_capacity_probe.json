@@ -5,7 +5,7 @@
       "url": "https://www.pjm.com/markets-and-operations/rpm",
       "http": 200,
       "ok": true,
-      "note": "링크 356건 · 본문 381KB"
+      "note": "링크 356건 · 본문 380KB"
     },
     {
       "id": "PJM_rpm_sub1",
@@ -19,21 +19,21 @@
       "url": "https://www.pjm.com/markets-and-operations/etools/capacity-exchange",
       "http": 200,
       "ok": true,
-      "note": "링크 11건 · 본문 82KB"
+      "note": "링크 11건 · 본문 81KB"
     },
     {
       "id": "PJM_rpm_sub3",
       "url": "https://www.pjm.com/markets-and-operations/ftr/historical-ftr-auction",
       "http": 200,
       "ok": false,
-      "note": "링크 0건 · 본문 69KB"
+      "note": "링크 0건 · 본문 68KB"
     },
     {
       "id": "PJM_rpm_sub4",
       "url": "https://www.pjm.com/markets-and-operations/billing-settlements-and-credit/frr-lse-capacity-rates",
       "http": 200,
       "ok": true,
-      "note": "링크 27건 · 본문 95KB"
+      "note": "링크 27건 · 본문 94KB"
     },
     {
       "id": "PJM_rpm_user",
@@ -47,7 +47,7 @@
       "url": "https://www.pjm.com/sitemap.xml",
       "http": 200,
       "ok": true,
-      "note": "링크 5건 · 본문 109KB"
+      "note": "링크 5건 · 본문 128KB"
     },
     {
       "id": "PDF_2029-2030",
@@ -462,11 +462,11 @@
     "https://www.pjm.com/-/media/DotCom/markets-ops/settlements/frr-lse-capacity-rates/2020-aep-apco-ferc-informational-filing.pdf",
     "https://www.pjm.com/-/media/DotCom/markets-ops/settlements/frr-lse-capacity-rates/2020-capacity-formula-template.xlsx",
     "https://www.pjm.com/-/media/DotCom/markets-ops/settlements/frr-lse-capacity-rates/2020-capacity-formula-rate-work-papers.pdf",
-    "https://www.pjm.com/markets-and-operations/rpm",
-    "https://www.pjm.com/markets-and-operations/etools/capacity-exchange",
-    "https://www.pjm.com/markets-and-operations/ftr/historical-ftr-auction",
-    "https://www.pjm.com/markets-and-operations/billing-settlements-and-credit/frr-lse-capacity-rates",
-    "https://www.pjm.com/planning/rtep-development/powerflow-cases/rpm-base-cases"
+    "http://www.pjm.com/markets-and-operations/rpm",
+    "http://www.pjm.com/markets-and-operations/etools/capacity-exchange",
+    "http://www.pjm.com/markets-and-operations/ftr/historical-ftr-auction",
+    "http://www.pjm.com/markets-and-operations/billing-settlements-and-credit/frr-lse-capacity-rates",
+    "http://www.pjm.com/planning/rtep-development/powerflow-cases/rpm-base-cases"
   ],
   "ambiguous": []
 }
