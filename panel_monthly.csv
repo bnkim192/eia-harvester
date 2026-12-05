@@ -3437,6 +3437,7 @@
 2026-11,PL-ENTSOE,PL,pl_price,240.79,EUR/MWh,actual,2026-11-30,entsoe-harvester/pl_wholesale_monthly.json,ok
 2026-11,PL-ENTSOE,PL,pl_price,240.75,EUR/MWh,actual,2026-12-04,entsoe-harvester/pl_wholesale_monthly.json,ok
 2026-12,PL-ENTSOE,PL,pl_price,381.53,EUR/MWh,actual,2026-12-04,entsoe-harvester/pl_wholesale_monthly.json,ok
+2026-12,PL-ENTSOE,PL,pl_price,365.15,EUR/MWh,actual,2026-12-05,entsoe-harvester/pl_wholesale_monthly.json,ok
 2026-01,US-MISO,MICHIGAN.HUB,lmp_da,90.406,$/MWh,actual,2026-08-11,miso_lmp_monthly.json,ok
 2026-02,US-MISO,MICHIGAN.HUB,lmp_da,51.835,$/MWh,actual,2026-08-11,miso_lmp_monthly.json,ok
 2026-03,US-MISO,MICHIGAN.HUB,lmp_da,39.527,$/MWh,actual,2026-08-11,miso_lmp_monthly.json,ok
@@ -3556,6 +3557,7 @@
 2026-11,US-MISO,MICHIGAN.HUB,lmp_da,38.232,$/MWh,actual,2026-11-30,miso_lmp_monthly.json,ok
 2026-11,US-MISO,MICHIGAN.HUB,lmp_da,38.504,$/MWh,actual,2026-12-04,miso_lmp_monthly.json,ok
 2026-12,US-MISO,MICHIGAN.HUB,lmp_da,43.703,$/MWh,actual,2026-12-04,miso_lmp_monthly.json,ok
+2026-12,US-MISO,MICHIGAN.HUB,lmp_da,40.874,$/MWh,actual,2026-12-05,miso_lmp_monthly.json,ok
 2015-01,US-RETAIL,AZ,retail_ind,5.84,cents/kWh,actual,2026-08-11,eia_industrial_prices_monthly.json,ok
 2015-02,US-RETAIL,AZ,retail_ind,5.98,cents/kWh,actual,2026-08-11,eia_industrial_prices_monthly.json,ok
 2015-03,US-RETAIL,AZ,retail_ind,5.95,cents/kWh,actual,2026-08-11,eia_industrial_prices_monthly.json,ok
@@ -4695,6 +4697,7 @@
 2026-11,US-RTO,MISO,d_df_err,-0.022465,ratio,actual,2026-11-30,eia_rto_monthly.csv,ok
 2026-11,US-RTO,MISO,d_df_err,-0.022393,ratio,actual,2026-12-04,eia_rto_monthly.csv,ok
 2026-12,US-RTO,MISO,d_df_err,-0.031386,ratio,actual,2026-12-04,eia_rto_monthly.csv,partial
+2026-12,US-RTO,MISO,d_df_err,-0.016097,ratio,actual,2026-12-05,eia_rto_monthly.csv,partial
 2019-01,US-RTO,MISO,d_load_factor,0.845522,ratio,actual,2026-08-11,eia_rto_monthly.csv,ok
 2019-02,US-RTO,MISO,d_load_factor,0.895018,ratio,actual,2026-08-11,eia_rto_monthly.csv,ok
 2019-03,US-RTO,MISO,d_load_factor,0.817399,ratio,actual,2026-08-11,eia_rto_monthly.csv,ok
@@ -4900,6 +4903,7 @@
 2026-11,US-RTO,MISO,d_load_factor,0.910836,ratio,actual,2026-11-30,eia_rto_monthly.csv,ok
 2026-11,US-RTO,MISO,d_load_factor,0.911001,ratio,actual,2026-12-04,eia_rto_monthly.csv,ok
 2026-12,US-RTO,MISO,d_load_factor,0.976746,ratio,actual,2026-12-04,eia_rto_monthly.csv,partial
+2026-12,US-RTO,MISO,d_load_factor,0.975695,ratio,actual,2026-12-05,eia_rto_monthly.csv,partial
 2019-01,US-RTO,MISO,d_load_mwh,5.78098e+07,MWh,actual,2026-08-11,eia_rto_monthly.csv,ok
 2019-02,US-RTO,MISO,d_load_mwh,5.05244e+07,MWh,actual,2026-08-11,eia_rto_monthly.csv,ok
 2019-03,US-RTO,MISO,d_load_mwh,5.23988e+07,MWh,actual,2026-08-11,eia_rto_monthly.csv,ok
@@ -5105,6 +5109,7 @@
 2026-11,US-RTO,MISO,d_load_mwh,4.42608e+07,MWh,actual,2026-11-30,eia_rto_monthly.csv,ok
 2026-11,US-RTO,MISO,d_load_mwh,5.10795e+07,MWh,actual,2026-12-04,eia_rto_monthly.csv,ok
 2026-12,US-RTO,MISO,d_load_mwh,5.3727e+06,MWh,actual,2026-12-04,eia_rto_monthly.csv,partial
+2026-12,US-RTO,MISO,d_load_mwh,7.22358e+06,MWh,actual,2026-12-05,eia_rto_monthly.csv,partial
 2019-01,US-RTO,MISO,d_ng_mwh,5.49106e+07,MWh,actual,2026-08-11,eia_rto_monthly.csv,ok
 2019-02,US-RTO,MISO,d_ng_mwh,4.7735e+07,MWh,actual,2026-08-11,eia_rto_monthly.csv,ok
 2019-03,US-RTO,MISO,d_ng_mwh,4.97702e+07,MWh,actual,2026-08-11,eia_rto_monthly.csv,ok
@@ -5309,6 +5314,7 @@
 2026-11,US-RTO,MISO,d_ng_mwh,4.41451e+07,MWh,actual,2026-11-30,eia_rto_monthly.csv,ok
 2026-11,US-RTO,MISO,d_ng_mwh,5.09668e+07,MWh,actual,2026-12-04,eia_rto_monthly.csv,ok
 2026-12,US-RTO,MISO,d_ng_mwh,5.49166e+06,MWh,actual,2026-12-04,eia_rto_monthly.csv,partial
+2026-12,US-RTO,MISO,d_ng_mwh,7.25929e+06,MWh,actual,2026-12-05,eia_rto_monthly.csv,partial
 2019-01,US-RTO,MISO,d_peak_day_mwh,2.20554e+06,MWh/day,actual,2026-08-11,eia_rto_monthly.csv,ok
 2019-02,US-RTO,MISO,d_peak_day_mwh,2.0161e+06,MWh/day,actual,2026-08-11,eia_rto_monthly.csv,ok
 2019-03,US-RTO,MISO,d_peak_day_mwh,2.06788e+06,MWh/day,actual,2026-08-11,eia_rto_monthly.csv,ok
@@ -5425,6 +5431,7 @@
 2026-11,US-RTO,MISO,d_peak_day_mwh,1.76012e+06,MWh/day,actual,2026-11-24,eia_rto_monthly.csv,partial
 2026-11,US-RTO,MISO,d_peak_day_mwh,1.86899e+06,MWh/day,actual,2026-11-27,eia_rto_monthly.csv,ok
 2026-12,US-RTO,MISO,d_peak_day_mwh,1.83354e+06,MWh/day,actual,2026-12-04,eia_rto_monthly.csv,partial
+2026-12,US-RTO,MISO,d_peak_day_mwh,1.85088e+06,MWh/day,actual,2026-12-05,eia_rto_monthly.csv,partial
 2024-01,US-RTO,MISO,df_err,-0.0163418,ratio,actual,2026-08-11,eia_hourly_rto.csv,ok
 2024-02,US-RTO,MISO,df_err,-0.0305231,ratio,actual,2026-08-11,eia_hourly_rto.csv,ok
 2024-03,US-RTO,MISO,df_err,-0.0361105,ratio,actual,2026-08-11,eia_hourly_rto.csv,ok
@@ -5571,6 +5578,7 @@
 2026-11,US-RTO,MISO,df_err,-0.0209582,ratio,actual,2026-11-30,eia_hourly_rto.csv,ok
 2026-11,US-RTO,MISO,df_err,-0.0222116,ratio,actual,2026-12-04,eia_hourly_rto.csv,ok
 2026-12,US-RTO,MISO,df_err,-0.024229,ratio,actual,2026-12-04,eia_hourly_rto.csv,ok
+2026-12,US-RTO,MISO,df_err,-0.016276,ratio,actual,2026-12-05,eia_hourly_rto.csv,ok
 2024-01,US-RTO,MISO,load_factor,0.764061,ratio,actual,2026-08-11,eia_hourly_rto.csv,ok
 2024-02,US-RTO,MISO,load_factor,0.822619,ratio,actual,2026-08-11,eia_hourly_rto.csv,ok
 2024-03,US-RTO,MISO,load_factor,0.821842,ratio,actual,2026-08-11,eia_hourly_rto.csv,ok
@@ -5721,6 +5729,7 @@
 2026-11,US-RTO,MISO,load_factor,0.821678,ratio,actual,2026-11-30,eia_hourly_rto.csv,ok
 2026-11,US-RTO,MISO,load_factor,0.856939,ratio,actual,2026-12-04,eia_hourly_rto.csv,ok
 2026-12,US-RTO,MISO,load_factor,0.897098,ratio,actual,2026-12-04,eia_hourly_rto.csv,ok
+2026-12,US-RTO,MISO,load_factor,0.898881,ratio,actual,2026-12-05,eia_hourly_rto.csv,ok
 2024-01,US-RTO,MISO,load_mwh,5.83361e+07,MWh,actual,2026-08-11,eia_hourly_rto.csv,ok
 2024-02,US-RTO,MISO,load_mwh,4.82293e+07,MWh,actual,2026-08-11,eia_hourly_rto.csv,ok
 2024-03,US-RTO,MISO,load_mwh,4.89252e+07,MWh,actual,2026-08-11,eia_hourly_rto.csv,ok
@@ -5871,6 +5880,7 @@
 2026-11,US-RTO,MISO,load_mwh,5.08491e+07,MWh,actual,2026-11-30,eia_hourly_rto.csv,ok
 2026-11,US-RTO,MISO,load_mwh,5.09386e+07,MWh,actual,2026-12-04,eia_hourly_rto.csv,ok
 2026-12,US-RTO,MISO,load_mwh,6.65968e+06,MWh,actual,2026-12-04,eia_hourly_rto.csv,ok
+2026-12,US-RTO,MISO,load_mwh,8.47235e+06,MWh,actual,2026-12-05,eia_hourly_rto.csv,ok
 2024-01,US-RTO,MISO,ng_net,5.81539e+07,MWh,actual,2026-08-11,eia_hourly_rto.csv,ok
 2024-02,US-RTO,MISO,ng_net,4.71383e+07,MWh,actual,2026-08-11,eia_hourly_rto.csv,ok
 2024-03,US-RTO,MISO,ng_net,4.85617e+07,MWh,actual,2026-08-11,eia_hourly_rto.csv,ok
@@ -6012,6 +6022,7 @@
 2026-11,US-RTO,MISO,ng_net,4.94326e+07,MWh,actual,2026-11-30,eia_hourly_rto.csv,ok
 2026-11,US-RTO,MISO,ng_net,5.08105e+07,MWh,actual,2026-12-04,eia_hourly_rto.csv,ok
 2026-12,US-RTO,MISO,ng_net,5.90848e+06,MWh,actual,2026-12-04,eia_hourly_rto.csv,ok
+2026-12,US-RTO,MISO,ng_net,7.67612e+06,MWh,actual,2026-12-05,eia_hourly_rto.csv,ok
 2024-01,US-RTO,MISO,peak_mw,102621,MW,actual,2026-08-11,eia_hourly_rto.csv,ok
 2024-02,US-RTO,MISO,peak_mw,84237,MW,actual,2026-08-11,eia_hourly_rto.csv,ok
 2024-03,US-RTO,MISO,peak_mw,80015,MW,actual,2026-08-11,eia_hourly_rto.csv,ok
@@ -6272,6 +6283,7 @@
 2026-11,US-RTO,PJM,d_df_err,0.015855,ratio,actual,2026-11-30,eia_rto_monthly.csv,ok
 2026-11,US-RTO,PJM,d_df_err,0.015326,ratio,actual,2026-12-04,eia_rto_monthly.csv,ok
 2026-12,US-RTO,PJM,d_df_err,0.016339,ratio,actual,2026-12-04,eia_rto_monthly.csv,partial
+2026-12,US-RTO,PJM,d_df_err,0.019601,ratio,actual,2026-12-05,eia_rto_monthly.csv,partial
 2019-01,US-RTO,PJM,d_load_factor,0.791288,ratio,actual,2026-08-11,eia_rto_monthly.csv,ok
 2019-02,US-RTO,PJM,d_load_factor,0.803278,ratio,actual,2026-08-11,eia_rto_monthly.csv,ok
 2019-03,US-RTO,PJM,d_load_factor,0.806365,ratio,actual,2026-08-11,eia_rto_monthly.csv,ok
@@ -6475,6 +6487,7 @@
 2026-11,US-RTO,PJM,d_load_factor,0.894304,ratio,actual,2026-11-30,eia_rto_monthly.csv,ok
 2026-11,US-RTO,PJM,d_load_factor,0.894728,ratio,actual,2026-12-04,eia_rto_monthly.csv,ok
 2026-12,US-RTO,PJM,d_load_factor,0.988377,ratio,actual,2026-12-04,eia_rto_monthly.csv,partial
+2026-12,US-RTO,PJM,d_load_factor,0.976366,ratio,actual,2026-12-05,eia_rto_monthly.csv,partial
 2019-01,US-RTO,PJM,d_load_mwh,7.50102e+07,MWh,actual,2026-08-11,eia_rto_monthly.csv,ok
 2019-02,US-RTO,PJM,d_load_mwh,6.43792e+07,MWh,actual,2026-08-11,eia_rto_monthly.csv,ok
 2019-03,US-RTO,PJM,d_load_mwh,6.63028e+07,MWh,actual,2026-08-11,eia_rto_monthly.csv,ok
@@ -6678,6 +6691,7 @@
 2026-11,US-RTO,PJM,d_load_mwh,5.63924e+07,MWh,actual,2026-11-30,eia_rto_monthly.csv,ok
 2026-11,US-RTO,PJM,d_load_mwh,6.5099e+07,MWh,actual,2026-12-04,eia_rto_monthly.csv,ok
 2026-12,US-RTO,PJM,d_load_mwh,7.09876e+06,MWh,actual,2026-12-04,eia_rto_monthly.csv,partial
+2026-12,US-RTO,PJM,d_load_mwh,9.34998e+06,MWh,actual,2026-12-05,eia_rto_monthly.csv,partial
 2019-01,US-RTO,PJM,d_ng_mwh,7.14505e+07,MWh,actual,2026-08-11,eia_rto_monthly.csv,ok
 2019-02,US-RTO,PJM,d_ng_mwh,6.54097e+07,MWh,actual,2026-08-11,eia_rto_monthly.csv,ok
 2019-03,US-RTO,PJM,d_ng_mwh,6.7681e+07,MWh,actual,2026-08-11,eia_rto_monthly.csv,ok
@@ -6881,6 +6895,7 @@
 2026-11,US-RTO,PJM,d_ng_mwh,5.72646e+07,MWh,actual,2026-11-30,eia_rto_monthly.csv,ok
 2026-11,US-RTO,PJM,d_ng_mwh,6.61703e+07,MWh,actual,2026-12-04,eia_rto_monthly.csv,ok
 2026-12,US-RTO,PJM,d_ng_mwh,7.08408e+06,MWh,actual,2026-12-04,eia_rto_monthly.csv,partial
+2026-12,US-RTO,PJM,d_ng_mwh,9.36344e+06,MWh,actual,2026-12-05,eia_rto_monthly.csv,partial
 2019-01,US-RTO,PJM,d_peak_day_mwh,3.05791e+06,MWh/day,actual,2026-08-11,eia_rto_monthly.csv,ok
 2019-02,US-RTO,PJM,d_peak_day_mwh,2.86234e+06,MWh/day,actual,2026-08-11,eia_rto_monthly.csv,ok
 2019-03,US-RTO,PJM,d_peak_day_mwh,2.6524e+06,MWh/day,actual,2026-08-11,eia_rto_monthly.csv,ok
@@ -7137,6 +7152,7 @@
 2026-11,US-RTO,PJM,df_err,0.0159659,ratio,actual,2026-11-30,eia_hourly_rto.csv,ok
 2026-11,US-RTO,PJM,df_err,0.0158654,ratio,actual,2026-12-04,eia_hourly_rto.csv,ok
 2026-12,US-RTO,PJM,df_err,0.0192888,ratio,actual,2026-12-04,eia_hourly_rto.csv,ok
+2026-12,US-RTO,PJM,df_err,0.0235409,ratio,actual,2026-12-05,eia_hourly_rto.csv,ok
 2024-01,US-RTO,PJM,load_factor,0.757363,ratio,actual,2026-08-11,eia_hourly_rto.csv,ok
 2024-02,US-RTO,PJM,load_factor,0.825209,ratio,actual,2026-08-11,eia_hourly_rto.csv,ok
 2024-03,US-RTO,PJM,load_factor,0.796279,ratio,actual,2026-08-11,eia_hourly_rto.csv,ok
@@ -7285,6 +7301,7 @@
 2026-11,US-RTO,PJM,load_factor,0.841286,ratio,actual,2026-11-30,eia_hourly_rto.csv,ok
 2026-11,US-RTO,PJM,load_factor,0.84158,ratio,actual,2026-12-04,eia_hourly_rto.csv,ok
 2026-12,US-RTO,PJM,load_factor,0.882353,ratio,actual,2026-12-04,eia_hourly_rto.csv,ok
+2026-12,US-RTO,PJM,load_factor,0.8658,ratio,actual,2026-12-05,eia_hourly_rto.csv,ok
 2024-01,US-RTO,PJM,load_mwh,7.54773e+07,MWh,actual,2026-08-11,eia_hourly_rto.csv,ok
 2024-02,US-RTO,PJM,load_mwh,6.4526e+07,MWh,actual,2026-08-11,eia_hourly_rto.csv,ok
 2024-03,US-RTO,PJM,load_mwh,6.10656e+07,MWh,actual,2026-08-11,eia_hourly_rto.csv,ok
@@ -7433,6 +7450,7 @@
 2026-11,US-RTO,PJM,load_mwh,6.47015e+07,MWh,actual,2026-11-30,eia_hourly_rto.csv,ok
 2026-11,US-RTO,PJM,load_mwh,6.49044e+07,MWh,actual,2026-12-04,eia_hourly_rto.csv,ok
 2026-12,US-RTO,PJM,load_mwh,8.7214e+06,MWh,actual,2026-12-04,eia_hourly_rto.csv,ok
+2026-12,US-RTO,PJM,load_mwh,1.08655e+07,MWh,actual,2026-12-05,eia_hourly_rto.csv,ok
 2024-01,US-RTO,PJM,ng_net,7.93129e+07,MWh,actual,2026-08-11,eia_hourly_rto.csv,ok
 2024-02,US-RTO,PJM,ng_net,6.7628e+07,MWh,actual,2026-08-11,eia_hourly_rto.csv,ok
 2024-03,US-RTO,PJM,ng_net,6.42673e+07,MWh,actual,2026-08-11,eia_hourly_rto.csv,ok
@@ -7573,6 +7591,7 @@
 2026-11,US-RTO,PJM,ng_net,6.41968e+07,MWh,actual,2026-11-30,eia_hourly_rto.csv,ok
 2026-11,US-RTO,PJM,ng_net,6.59854e+07,MWh,actual,2026-12-04,eia_hourly_rto.csv,ok
 2026-12,US-RTO,PJM,ng_net,7.5942e+06,MWh,actual,2026-12-04,eia_hourly_rto.csv,ok
+2026-12,US-RTO,PJM,ng_net,9.87734e+06,MWh,actual,2026-12-05,eia_hourly_rto.csv,ok
 2024-01,US-RTO,PJM,peak_mw,133949,MW,actual,2026-08-11,eia_hourly_rto.csv,ok
 2024-02,US-RTO,PJM,peak_mw,112347,MW,actual,2026-08-11,eia_hourly_rto.csv,ok
 2024-03,US-RTO,PJM,peak_mw,106217,MW,actual,2026-08-11,eia_hourly_rto.csv,ok
