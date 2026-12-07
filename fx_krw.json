@@ -1,13 +1,13 @@
 {
   "source": "Frankfurter (ECB reference rates)",
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "unit": "KRW per 1 unit foreign currency",
   "rates": {
-    "USD": 1319.85,
-    "EUR": 1425.57,
-    "PLN": 320.4248,
-    "CNY": 197.8612,
-    "CAD": 924.974,
-    "IDR": 0.0717
+    "USD": 1312.324,
+    "EUR": 1425.84,
+    "PLN": 321.86,
+    "CNY": 196.8767,
+    "CAD": 923.053,
+    "IDR": 0.0714
   }
 }

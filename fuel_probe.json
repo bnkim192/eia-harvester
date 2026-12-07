@@ -22,7 +22,7 @@
       "url": "https://www.imf.org/-/media/Files/Research/CommodityPrices/Monthly/external-data.ashx",
       "http": 403,
       "ok": false,
-      "note": "len=466"
+      "note": "len=464"
     },
     {
       "id": "IMF_xlsx",
@@ -150,7 +150,7 @@
       "url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
       "http": 200,
       "ok": true,
-      "note": "xlsx(YYYYMnn) 미발견 hdr=-1 dcol=-1 → 날짜셀 파서: 날짜열1 가격열11(EEX Emissions market / P) 일별 209건 → 월 11건"
+      "note": "xlsx(YYYYMnn) 미발견 hdr=-1 dcol=-1 → 날짜셀 파서: 날짜열1 가격열11(EEX Emissions market / P) 일별 210건 → 월 11건"
     },
     {
       "id": "EUA_EEXemis",
@@ -244,9 +244,9 @@
       "id": "EEX_group",
       "tier": 3,
       "url": "https://api.eex-group.com/",
-      "http": 404,
+      "http": null,
       "ok": false,
-      "note": "ct=text/plain | 404 Not Found: The requested resource could not be found. This may be due to a typo in the URL or an attempt to access a non-existent endpoint."
+      "note": "EXC HTTPSConnectionPool(host='api.eex-group.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='api.eex-group.com', port=443): Failed to resolve 'api.eex-group.com' ([Errno -2] Name or service not known)\"))"
     },
     {
       "id": "EEX_auc",
