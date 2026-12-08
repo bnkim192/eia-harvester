@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-07",
+ "built_at": "2026-12-08",
  "notes": [],
  "targets": {
   "US-RETAIL/AZ/retail_ind": {
@@ -344,17 +344,17 @@
     "A": {
      "1": {
       "n_origins": 32,
-      "mape": 13.197,
+      "mape": 13.159,
       "gate": "pass"
      },
      "3": {
       "n_origins": 26,
-      "mape": 16.698,
+      "mape": 16.637,
       "gate": "pass"
      },
      "6": {
       "n_origins": 17,
-      "mape": 17.647,
+      "mape": 17.519,
       "gate": "insufficient_n"
      }
     }
