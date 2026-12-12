@@ -5,7 +5,7 @@
       "url": "https://www.pjm.com/markets-and-operations/rpm",
       "http": 200,
       "ok": true,
-      "note": "링크 356건 · 본문 380KB"
+      "note": "링크 358건 · 본문 383KB"
     },
     {
       "id": "PJM_rpm_sub1",
@@ -40,14 +40,14 @@
       "url": "https://www.pjm.com/markets-and-operations/rpm/rpm-auction-user-info",
       "http": 200,
       "ok": false,
-      "note": "링크 0건 · 본문 26KB"
+      "note": "링크 0건 · 본문 25KB"
     },
     {
       "id": "PJM_sitemap",
       "url": "https://www.pjm.com/sitemap.xml",
       "http": 200,
       "ok": true,
-      "note": "링크 5건 · 본문 129KB"
+      "note": "링크 5건 · 본문 128KB"
     },
     {
       "id": "PDF_2029-2030",
@@ -70,6 +70,8 @@
   ],
   "files": [
     "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/rpm-auction-schedule.xlsx",
+    "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2030-2031/2030-2031-default-new-entry-mopr-offer-prices.xlsx",
+    "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2030-2031/2030-2031-default-gross-acr-values-for-mopr-and-msoc-purposes.xlsx",
     "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction.xlsx",
     "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction-report.pdf",
     "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-pre-auction-credit-calculator.xlsx",
@@ -462,11 +464,11 @@
     "https://www.pjm.com/-/media/DotCom/markets-ops/settlements/frr-lse-capacity-rates/2020-aep-apco-ferc-informational-filing.pdf",
     "https://www.pjm.com/-/media/DotCom/markets-ops/settlements/frr-lse-capacity-rates/2020-capacity-formula-template.xlsx",
     "https://www.pjm.com/-/media/DotCom/markets-ops/settlements/frr-lse-capacity-rates/2020-capacity-formula-rate-work-papers.pdf",
-    "https://www.pjm.com/markets-and-operations/rpm",
-    "https://www.pjm.com/markets-and-operations/etools/capacity-exchange",
-    "https://www.pjm.com/markets-and-operations/ftr/historical-ftr-auction",
-    "https://www.pjm.com/markets-and-operations/billing-settlements-and-credit/frr-lse-capacity-rates",
-    "https://www.pjm.com/planning/rtep-development/powerflow-cases/rpm-base-cases"
+    "http://www.pjm.com/markets-and-operations/rpm",
+    "http://www.pjm.com/markets-and-operations/etools/capacity-exchange",
+    "http://www.pjm.com/markets-and-operations/ftr/historical-ftr-auction",
+    "http://www.pjm.com/markets-and-operations/billing-settlements-and-credit/frr-lse-capacity-rates",
+    "http://www.pjm.com/planning/rtep-development/powerflow-cases/rpm-base-cases"
   ],
   "ambiguous": []
 }
