@@ -6,7 +6,7 @@
   "timezone": "Eastern"
  },
  "probe": {
-  "checked_at": "2026-12-13T00:43",
+  "checked_at": "2026-12-14T00:18",
   "rto_routes": [
    "region-data",
    "fuel-type-data",
@@ -33,11 +33,11 @@
    }
   },
   "timezone_values": [
-   "Eastern",
-   "Central",
-   "Pacific",
    "Arizona",
-   "Mountain"
+   "Mountain",
+   "Eastern",
+   "Pacific",
+   "Central"
   ],
   "candidates": [
    {
@@ -50,12 +50,12 @@
    }
   ],
   "rowcount_check": {
-   "actual": 17388,
-   "expect_max": 26190,
+   "actual": 17394,
+   "expect_max": 26196,
    "ratio": 0.664
   },
   "timezone_in_response": {
-   "Eastern": 17388
+   "Eastern": 17394
   },
   "duplicate_overwrites": 0
  },
@@ -70,7 +70,7 @@
   "NG"
  ],
  "start": "2015-01-01",
- "daily_rows": 17388,
+ "daily_rows": 17394,
  "months": 96,
  "range": [
   "2019-01",
@@ -839,12 +839,12 @@
     "ng_mwh": 50966773.0
    },
    "2026-12": {
-    "days": 11,
-    "load_mwh": 19591365.0,
+    "days": 12,
+    "load_mwh": 21308443.0,
     "peak_day_mwh": 1859907.0,
-    "mean_day_mwh": 1781033.2,
-    "df_err": -0.028814,
-    "ng_mwh": 19669899.0
+    "mean_day_mwh": 1775703.6,
+    "df_err": -0.028595,
+    "ng_mwh": 21409051.0
    }
   },
   "PJM": {
@@ -1609,12 +1609,12 @@
     "ng_mwh": 66170295.0
    },
    "2026-12": {
-    "days": 11,
-    "load_mwh": 25377152.0,
+    "days": 12,
+    "load_mwh": 27681816.0,
     "peak_day_mwh": 2429438.0,
-    "mean_day_mwh": 2307013.8,
-    "df_err": 0.020841,
-    "ng_mwh": 25596215.0
+    "mean_day_mwh": 2306818.0,
+    "df_err": 0.020851,
+    "ng_mwh": 27974252.0
    }
   }
  }
