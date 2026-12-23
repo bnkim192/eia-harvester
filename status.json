@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-22",
+ "built_at": "2026-12-23",
  "base_ym": "2026-12",
  "sources": {
   "steo_gas": {
@@ -10,8 +10,8 @@
    "note": ""
   },
   "eia_retail": {
-   "rows": 846,
-   "latest_ym": "2026-09",
+   "rows": 852,
+   "latest_ym": "2026-10",
    "first_ym": "2015-01",
    "ok": true,
    "note": ""
@@ -34,7 +34,7 @@
    "ok": true,
    "note": "",
    "partial_months": [
-    "2026-12(21일)"
+    "2026-12(22일)"
    ]
   },
   "miso_lmp": {
@@ -79,11 +79,11 @@
   }
  },
  "panel": {
-  "added": 0,
-  "revised": 32,
-  "unchanged": 4239,
-  "rows": 8161,
-  "keys": 4283
+  "added": 6,
+  "revised": 30,
+  "unchanged": 4241,
+  "rows": 8197,
+  "keys": 4289
  },
  "vintages": {
   "rows": 75,
@@ -221,10 +221,10 @@
    ]
   },
   "US-RETAIL/retail_ind": {
-   "months": 141,
+   "months": 142,
    "range": [
     "2015-01",
-    "2026-09"
+    "2026-10"
    ],
    "entities": [
     "AZ",
@@ -348,7 +348,7 @@
  },
  "notes": [
   "STEO 실적/전망 경계는 '발표월 이전=실적' 휴리스틱이다. 최근 1~2개월은 잠정치 가능.",
-  "일별 RTO 부분월(일수<25) status=partial: ['2026-12(21일)']",
+  "일별 RTO 부분월(일수<25) status=partial: ['2026-12(22일)']",
   "OT 에너지 계열에 13개월 영구 결손(HOEP 종료~존가격 보존 시작). 두 계열은 가격 정의가 달라 결합하지 않는다."
  ],
  "excluded": {
