@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-23",
+ "built_at": "2026-12-24",
  "base_ym": "2026-12",
  "sources": {
   "steo_gas": {
@@ -34,7 +34,7 @@
    "ok": true,
    "note": "",
    "partial_months": [
-    "2026-12(22일)"
+    "2026-12(23일)"
    ]
   },
   "miso_lmp": {
@@ -53,14 +53,14 @@
    "partial_months": []
   },
   "ieso_price": {
-   "rows": 109,
+   "rows": 81,
    "latest_ym": "2026-12",
-   "first_ym": "2018-01",
+   "first_ym": "2019-01",
    "ok": true,
    "note": "",
-   "gap_months": 13,
+   "gap_months": 17,
    "zonal_months": 7,
-   "hoep_months": 88
+   "hoep_months": 60
   },
   "ieso_ga": {
    "rows": 51,
@@ -71,7 +71,7 @@
    "gate_fail": []
   },
   "entsoe_pl": {
-   "rows": 85,
+   "rows": 75,
    "latest_ym": "2026-12",
    "first_ym": "2019-12",
    "ok": true,
@@ -79,10 +79,10 @@
   }
  },
  "panel": {
-  "added": 6,
-  "revised": 30,
-  "unchanged": 4241,
-  "rows": 8197,
+  "added": 0,
+  "revised": 33,
+  "unchanged": 4206,
+  "rows": 8230,
   "keys": 4289
  },
  "vintages": {
@@ -348,8 +348,8 @@
  },
  "notes": [
   "STEO 실적/전망 경계는 '발표월 이전=실적' 휴리스틱이다. 최근 1~2개월은 잠정치 가능.",
-  "일별 RTO 부분월(일수<25) status=partial: ['2026-12(22일)']",
-  "OT 에너지 계열에 13개월 영구 결손(HOEP 종료~존가격 보존 시작). 두 계열은 가격 정의가 달라 결합하지 않는다."
+  "일별 RTO 부분월(일수<25) status=partial: ['2026-12(23일)']",
+  "OT 에너지 계열에 17개월 영구 결손(HOEP 종료~존가격 보존 시작). 두 계열은 가격 정의가 달라 결합하지 않는다."
  ],
  "excluded": {
   "US-PJM": "확보 불가 종결 — EIA v2 라우트 404, Data Miner2 로그인 도메인 사내망 차단"

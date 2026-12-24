@@ -48,20 +48,6 @@
       "http": 200,
       "ok": true,
       "note": "링크 5건 · 본문 128KB"
-    },
-    {
-      "id": "PDF_2029-2030",
-      "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction-report.pdf",
-      "http": 200,
-      "ok": false,
-      "note": "pages=9 행 0개 · simulated 페이지 0개 제외"
-    },
-    {
-      "id": "PDF_2029-2030",
-      "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf",
-      "http": 200,
-      "ok": true,
-      "note": "pages=20 행 18개 · simulated 페이지 2개 제외"
     }
   ],
   "braYears": [

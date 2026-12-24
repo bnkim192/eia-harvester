@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-23",
+ "built_at": "2026-12-24",
  "notes": [],
  "targets": {
   "US-RETAIL/AZ/retail_ind": {
@@ -344,17 +344,17 @@
     "A": {
      "1": {
       "n_origins": 32,
-      "mape": 13.17,
+      "mape": 13.418,
       "gate": "pass"
      },
      "3": {
       "n_origins": 26,
-      "mape": 16.646,
-      "gate": "pass"
+      "mape": 19.19,
+      "gate": "fail"
      },
      "6": {
       "n_origins": 17,
-      "mape": 17.532,
+      "mape": 19.271,
       "gate": "insufficient_n"
      }
     }
@@ -411,8 +411,8 @@
  "summary": {
   "scorecard_rows": 213,
   "growth_rows": 18,
-  "pass": 27,
-  "fail": 5,
+  "pass": 26,
+  "fail": 6,
   "insufficient_n": 28
  },
  "gas_path_note": "백테스트는 gas_path=realized 다. STEO forward 의 과거 vintage 가 없어 완전연쇄(가스 예측오차 포함) 검증은 steo_vintages.csv 축적 후에 가능하다."
