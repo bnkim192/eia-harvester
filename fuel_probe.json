@@ -76,65 +76,65 @@
       "id": "STQ_ttf.f",
       "tier": 2,
       "url": "https://stooq.com/q/d/l/?s=ttf.f&i=m",
-      "http": 200,
+      "http": null,
       "ok": false,
-      "note": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T"
+      "note": "EXC HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=ttf.f&i=m (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7fb083232900>, 'Connection to stooq.com timed out. (connect timeout=60)'))"
     },
     {
       "id": "STQ_co2.f",
       "tier": 2,
       "url": "https://stooq.com/q/d/l/?s=co2.f&i=m",
-      "http": 200,
+      "http": null,
       "ok": false,
-      "note": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T"
+      "note": "EXC HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=co2.f&i=m (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7fb090c709e0>, 'Connection to stooq.com timed out. (connect timeout=60)'))"
     },
     {
       "id": "STQ_eua.f",
       "tier": 2,
       "url": "https://stooq.com/q/d/l/?s=eua.f&i=m",
-      "http": 200,
+      "http": null,
       "ok": false,
-      "note": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T"
+      "note": "EXC HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=eua.f&i=m (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7fb082d24bf0>, 'Connection to stooq.com timed out. (connect timeout=60)'))"
     },
     {
       "id": "STQ_atw.f",
       "tier": 2,
       "url": "https://stooq.com/q/d/l/?s=atw.f&i=m",
-      "http": 200,
+      "http": null,
       "ok": false,
-      "note": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T"
+      "note": "EXC HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=atw.f&i=m (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7fb082d25580>, 'Connection to stooq.com timed out. (connect timeout=60)'))"
     },
     {
       "id": "STQ_coal.f",
       "tier": 2,
       "url": "https://stooq.com/q/d/l/?s=coal.f&i=m",
-      "http": 200,
+      "http": null,
       "ok": false,
-      "note": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T"
+      "note": "EXC HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=coal.f&i=m (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7fb082d25eb0>, 'Connection to stooq.com timed out. (connect timeout=60)'))"
     },
     {
       "id": "STQ_ng.f",
       "tier": 2,
       "url": "https://stooq.com/q/d/l/?s=ng.f&i=m",
-      "http": 200,
+      "http": null,
       "ok": false,
-      "note": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T"
+      "note": "EXC HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=ng.f&i=m (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7fb090c71070>, 'Connection to stooq.com timed out. (connect timeout=60)'))"
     },
     {
       "id": "STQ_ttfg.f",
       "tier": 2,
       "url": "https://stooq.com/q/d/l/?s=ttfg.f&i=m",
-      "http": 200,
+      "http": null,
       "ok": false,
-      "note": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T"
+      "note": "EXC HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=ttfg.f&i=m (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7fb083232e10>, 'Connection to stooq.com timed out. (connect timeout=60)'))"
     },
     {
       "id": "STQ_carb.f",
       "tier": 2,
       "url": "https://stooq.com/q/d/l/?s=carb.f&i=m",
-      "http": 200,
+      "http": null,
       "ok": false,
-      "note": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T"
+      "note": "EXC HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=carb.f&i=m (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7fb082d25eb0>, 'Connection to stooq.com timed out. (connect timeout=60)'))"
     },
     {
       "id": "EUA_EEXauc",
