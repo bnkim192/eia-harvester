@@ -172,9 +172,9 @@
       "id": "EC_spec",
       "tier": 1,
       "url": "https://api.energy-charts.info/openapi.json",
-      "http": 200,
-      "ok": true,
-      "note": "전체 37경로 · 관련 ['/v2/price', '/v2/price_current', '/v2/price_next_day', '/price']"
+      "http": null,
+      "ok": false,
+      "note": "EXC HTTPSConnectionPool(host='api.energy-charts.info', port=443): Read timed out. (read timeout=60)"
     },
     {
       "id": "EMBER_spec",
