@@ -22,7 +22,7 @@
       "url": "https://www.imf.org/-/media/Files/Research/CommodityPrices/Monthly/external-data.ashx",
       "http": 403,
       "ok": false,
-      "note": "len=466"
+      "note": "len=464"
     },
     {
       "id": "IMF_xlsx",
@@ -30,7 +30,7 @@
       "url": "https://www.imf.org/-/media/Files/Research/CommodityPrices/Monthly/ExternalData.ashx",
       "http": 403,
       "ok": false,
-      "note": "len=461"
+      "note": "len=459"
     },
     {
       "id": "YH_KEUA",
@@ -172,9 +172,9 @@
       "id": "EC_spec",
       "tier": 1,
       "url": "https://api.energy-charts.info/openapi.json",
-      "http": null,
+      "http": 503,
       "ok": false,
-      "note": "EXC HTTPSConnectionPool(host='api.energy-charts.info', port=443): Read timed out. (read timeout=60)"
+      "note": "<html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n"
     },
     {
       "id": "EMBER_spec",
