@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-31",
+ "built_at": "2027-01-01",
  "notes": [],
  "targets": {
   "US-RETAIL/AZ/retail_ind": {
@@ -10,7 +10,7 @@
    ],
    "transform": "log",
    "gas_transform": "log",
-   "lag_months": 2,
+   "lag_months": 3,
    "live": false,
    "pass_through": 1.0,
    "rto": null,
@@ -57,7 +57,7 @@
    ],
    "transform": "log",
    "gas_transform": "log",
-   "lag_months": 2,
+   "lag_months": 3,
    "live": true,
    "pass_through": 1.0,
    "rto": null,
@@ -104,7 +104,7 @@
    ],
    "transform": "log",
    "gas_transform": "log",
-   "lag_months": 2,
+   "lag_months": 3,
    "live": true,
    "pass_through": 1.0,
    "rto": "MISO",
@@ -173,7 +173,7 @@
    ],
    "transform": "log",
    "gas_transform": "log",
-   "lag_months": 2,
+   "lag_months": 3,
    "live": true,
    "pass_through": 1.0,
    "rto": "PJM",
@@ -242,7 +242,7 @@
    ],
    "transform": "log",
    "gas_transform": "log",
-   "lag_months": 2,
+   "lag_months": 3,
    "live": true,
    "pass_through": 1.0,
    "rto": null,
@@ -289,7 +289,7 @@
    ],
    "transform": "log",
    "gas_transform": "log",
-   "lag_months": 2,
+   "lag_months": 3,
    "live": true,
    "pass_through": 1.0,
    "rto": null,
@@ -329,10 +329,10 @@
    }
   },
   "PL-ENTSOE/PL/pl_price": {
-   "months": 85,
+   "months": 86,
    "range": [
     "2019-12",
-    "2026-12"
+    "2027-01"
    ],
    "transform": "log",
    "gas_transform": "log",
@@ -343,18 +343,18 @@
    "sets": {
     "A": {
      "1": {
-      "n_origins": 32,
-      "mape": 13.17,
+      "n_origins": 33,
+      "mape": 13.082,
       "gate": "pass"
      },
      "3": {
-      "n_origins": 26,
-      "mape": 16.646,
+      "n_origins": 27,
+      "mape": 17.181,
       "gate": "pass"
      },
      "6": {
-      "n_origins": 17,
-      "mape": 17.532,
+      "n_origins": 18,
+      "mape": 18.826,
       "gate": "insufficient_n"
      }
     }
@@ -368,7 +368,7 @@
    ],
    "transform": "log",
    "gas_transform": "log",
-   "lag_months": 20,
+   "lag_months": 21,
    "live": false,
    "pass_through": 0.6,
    "rto": null,
@@ -399,13 +399,14 @@
   }
  },
  "steo_vintages": {
-  "count": 5,
+  "count": 6,
   "list": [
    "2026-08",
    "2026-09",
    "2026-10",
    "2026-11",
-   "2026-12"
+   "2026-12",
+   "2027-01"
   ]
  },
  "summary": {

@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-31",
- "base_ym": "2026-12",
+ "built_at": "2027-01-01",
+ "base_ym": "2027-01",
  "sources": {
   "steo_gas": {
    "rows": 120,
@@ -17,8 +17,8 @@
    "note": ""
   },
   "eia_hourly_rto": {
-   "rows": 360,
-   "latest_ym": "2026-12",
+   "rows": 370,
+   "latest_ym": "2027-01",
    "first_ym": "2024-01",
    "ok": true,
    "note": "",
@@ -69,23 +69,23 @@
    "gate_fail": []
   },
   "entsoe_pl": {
-   "rows": 85,
-   "latest_ym": "2026-12",
+   "rows": 86,
+   "latest_ym": "2027-01",
    "first_ym": "2019-12",
    "ok": true,
    "note": ""
   }
  },
  "panel": {
-  "added": 0,
-  "revised": 29,
-  "unchanged": 4248,
-  "rows": 8419,
-  "keys": 4289
+  "added": 11,
+  "revised": 22,
+  "unchanged": 4255,
+  "rows": 8452,
+  "keys": 4300
  },
  "vintages": {
-  "rows": 75,
-  "added": 0
+  "rows": 87,
+  "added": 12
  },
  "coverage": {
   "CA-IESO/ga_class_b_amount": {
@@ -199,10 +199,10 @@
    ]
   },
   "PL-ENTSOE/pl_price": {
-   "months": 85,
+   "months": 86,
    "range": [
     "2019-12",
-    "2026-12"
+    "2027-01"
    ],
    "entities": [
     "PL"
@@ -289,10 +289,10 @@
    ]
   },
   "US-RTO/df_err": {
-   "months": 36,
+   "months": 37,
    "range": [
     "2024-01",
-    "2026-12"
+    "2027-01"
    ],
    "entities": [
     "MISO",
@@ -300,10 +300,10 @@
    ]
   },
   "US-RTO/load_factor": {
-   "months": 36,
+   "months": 37,
    "range": [
     "2024-01",
-    "2026-12"
+    "2027-01"
    ],
    "entities": [
     "MISO",
@@ -311,10 +311,10 @@
    ]
   },
   "US-RTO/load_mwh": {
-   "months": 36,
+   "months": 37,
    "range": [
     "2024-01",
-    "2026-12"
+    "2027-01"
    ],
    "entities": [
     "MISO",
@@ -322,10 +322,10 @@
    ]
   },
   "US-RTO/ng_net": {
-   "months": 36,
+   "months": 37,
    "range": [
     "2024-01",
-    "2026-12"
+    "2027-01"
    ],
    "entities": [
     "MISO",
@@ -333,10 +333,10 @@
    ]
   },
   "US-RTO/peak_mw": {
-   "months": 36,
+   "months": 37,
    "range": [
     "2024-01",
-    "2026-12"
+    "2027-01"
    ],
    "entities": [
     "MISO",
